@@ -1,2 +1,21 @@
-Feral Supplements is a modern fitness and supplement web application inspired by the branding and hardcore fitness culture of Feral Supplements
-. The project was created to capture the intense gym aesthetic and motivational atmosphere associated with professional bodybuilding and supplementation. It features an animated landing page, dynamic product filtering, supplement showcases, customer review functionality, and a personal training section with training and nutrition plans. Designed using HTML, CSS, and JavaScript, the website focuses on delivering an engaging user experience with responsive layouts, cinematic visuals, and fitness-oriented styling inspired by real-world supplement brands and bodybuilding communities.
+# Feral Supplements — Fitness E-commerce Website
+
+A fitness and supplement web experience inspired by bodybuilding and gym culture.
+
+## Overview
+This project explores a supplement-store experience with a high-energy visual direction and responsive interface.
+
+## Features
+- Animated landing page.
+- Supplement showcases and product filtering.
+- Customer review functionality.
+- Personal training section with training and nutrition plans.
+- Responsive layouts and fitness-oriented visual styling.
+
+## Technology
+HTML · CSS · JavaScript
+
+## Project focus
+Frontend development · Responsive web design · UI interactions · Product presentation
+
+Browse the source files in this repository to explore the implementation.
